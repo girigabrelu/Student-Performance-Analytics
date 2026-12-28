@@ -1,75 +1,47 @@
-Student Performance Analytics
+# Student Performance Analytics
 
-A Python-based data analysis project that explores student performance using marks, attendance, and grades.
+A Jupyter notebook exploring student marks, attendance, and grade distributions with a generated dataset of 100 synthetic records.
 
-Project Overview
+> **Important:** This is a practice project using synthetic data, not real student records. Marks are generated from attendance plus a random offset, so the resulting attendance/marks relationship is built into the data-generation formula. The notebook also uses unseeded randomness, so results can vary between runs. Its correlation should not be interpreted as evidence about real students.
 
-This project analyzes a dataset of 100 students to understand academic performance patterns and the relationship between attendance and marks.
+## What the notebook does
 
-Features
+- Generates student IDs, attendance, and marks with NumPy.
+- Builds and analyzes a Pandas DataFrame.
+- Calculates grade counts, attendance categories, summary statistics, and attendance/marks correlation.
+- Visualizes the generated data with Matplotlib.
 
-- Dataset generation using NumPy
-- Data cleaning and validation using Pandas
-- Statistical analysis of student marks
-- Grade distribution analysis
-- Attendance category analysis
-- Correlation analysis
-- Data visualization using Matplotlib
-
-Technologies Used
+## Technology
 
 - Python
 - NumPy
 - Pandas
 - Matplotlib
+- Seaborn (imported by the notebook)
 
-Visualizations
+## Repository contents
 
-- Attendance vs Marks – Scatter Plot
-- Grade Distribution – Bar Chart
-- Attendance Distribution – Pie Chart
-- Marks Distribution – Histogram
+- `Student_Performance_Analytics_V1.ipynb` — analysis notebook, including code and saved outputs.
+- `requirements.txt` — NumPy, Pandas, and Matplotlib requirements.
 
-Key Results
+## Setup and use
 
-Metric| Result
-Total Students| 100
-Average Marks| 74.23
-Pass Percentage| 100%
-High Attendance Students| 45%
-Attendance-Marks Correlation| 0.9973
+1. Clone the repository and enter its directory.
+2. Install the listed requirements and Seaborn, which the notebook imports but the current requirements file does not yet list:
 
-Project Structure
+   ```bash
+   python -m pip install -r requirements.txt seaborn
+   ```
 
-Student-Performance-Analytics/
-│
-├── Student_Performance_Analytics_V1.ipynb
-├── README.md
-└── requirements.txt
+3. Open `Student_Performance_Analytics_V1.ipynb` in Jupyter Notebook or Google Colab.
+4. Run the cells from top to bottom to regenerate the synthetic data and analysis.
 
-Installation
+## Potential next steps
 
-Install the required libraries:
+- Fix a random seed when reproducible example output is useful.
+- Separate data generation from analysis so alternative datasets can be explored.
+- Add tests for the grade and attendance-category rules.
 
-pip install -r requirements.txt
+## Author
 
-How to Run
-
-1. Clone this repository.
-2. Open the notebook using Jupyter Notebook or Google Colab.
-3. Run the cells sequentially to perform the analysis.
-
-Dataset
-
-This project uses a synthetic dataset of 100 students generated using NumPy.
-
-Note
-
-The dataset is synthetic. The observed correlation between attendance and marks is influenced by the data generation process and should not be interpreted as real-world evidence.
-
-Author
-
-Giri Gabrelu
-
-- GitHub: "@girigabrelu" (https://github.com/girigabrelu)
-- LinkedIn: "Giri Gabrelu" (https://www.linkedin.com/in/giri-gabrelu-850917380/)
+Giri Gabrelu · [GitHub](https://github.com/girigabrelu) · [LinkedIn](https://www.linkedin.com/in/giri-gabrelu-850917380/)
